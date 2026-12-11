@@ -119,129 +119,29 @@
   line-height: 1.4;
 }
 
-.skill-category-count {
-  display: block;
-  margin-top: 1px;
-  font-size: 0.7rem;
-  color: var(--text-muted);
-  font-weight: 400;
-  letter-spacing: 0.3px;
-}
-
 .skill-list {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
   list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: var(--spacing-lg);
-  position: relative;
-  z-index: 1;
+  margin: 0;
+  padding: 0;
 }
 
-/* SKILL ITEM - Diseño vertical claro */
-.skill-item {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: var(--spacing-xs);
-  transition: all 0.2s ease;
-  opacity: 1;
+.skill-list .technology-chip {
+  padding: 0.4rem 0.85rem;
+  gap: 0.45rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--text-color) 10%, transparent);
 }
 
-/* Prevenir saltos durante la carga */
-.skill-item:not(.animate) {
-  opacity: 1;
-}
-
-.skill-item.animate {
-  animation: fadeInUp 0.5s ease-out forwards;
-}
-
-/* Header: nombre y porcentaje juntos */
-.skill-name-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  margin-bottom: 6px;
-}
-
-.skill-name {
-  font-weight: 600;
-  color: var(--text-color);
-  font-size: 0.9rem;
-  transition: color 0.2s ease;
-}
-
-.skill-item:hover .skill-name {
+.technology-chip i {
+  width: 22px;
+  text-align: center;
   color: var(--primary-color);
 }
-
-/* Porcentaje junto al nombre */
-.skill-percentage {
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--primary-color);
-  transition: transform 0.2s ease;
-}
-
-.skill-item:hover .skill-percentage {
-  transform: scale(1.05);
-}
-
-/* Container de barra y nivel */
-.skill-bar-container {
-  position: relative;
-  display: flex;
-  align-items: center;
-  gap: var(--spacing-md);
-}
-
-/* Barra de progreso - sutil pero clara */
-.skill-bar {
-  flex: 1;
-  height: 6px;
-  background: var(--border-muted);
-  border-radius: var(--radius-full);
-  overflow: hidden;
-  position: relative;
-}
-
-.skill-progress {
-  height: 100%;
-  background: var(--primary-color);
-  border-radius: var(--radius-full);
-  width: 0%;
-  transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
-  position: relative;
-  will-change: width;
-}
-
-/* Brillo sutil al final de la barra */
-.skill-progress::after {
-  content: "";
-  position: absolute;
-  right: 0;
-  top: 0;
-  bottom: 0;
-  width: 20px;
-  background: linear-gradient(
-    90deg,
-    transparent 0%,
-    rgba(255, 255, 255, 0.3) 100%
-  );
-}
-
-/* Nivel en texto - alineado con la barra */
-.skill-level-label {
-  font-size: 0.7rem;
-  color: var(--text-muted);
-  font-weight: 500;
-  letter-spacing: 0.5px;
-  text-transform: uppercase;
-  min-width: 85px;
-  text-align: right;
-}
-
-/* Eliminadas: animaciones shimmer, badges complejos, estrellas, bordes izquierdos */
 
 /* Dark theme adjustments */
 [data-theme="dark"] .skill-category {
@@ -253,15 +153,6 @@
 [data-theme="dark"] .skill-category:hover {
   background: rgba(255, 255, 255, 0.04);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
-}
-
-[data-theme="dark"] .skill-bar {
-  background: rgba(255, 255, 255, 0.06);
-}
-
-[data-theme="dark"] .skill-progress::after {
-  border-color: var(--bg-color);
-  box-shadow: 0 0 0 2px rgba(var(--primary-rgb), 0.3);
 }
 
 [data-theme="dark"] .skill-category-header {
@@ -302,26 +193,5 @@
     width: 32px;
     height: 32px;
     font-size: 1rem;
-  }
-
-  .skill-list {
-    gap: var(--spacing-md);
-  }
-
-  .skill-name {
-    font-size: 0.85rem;
-  }
-
-  .skill-percentage {
-    font-size: 0.8rem;
-  }
-
-  .skill-bar {
-    height: 5px;
-  }
-
-  .skill-level-label {
-    font-size: 0.65rem;
-    min-width: 75px;
   }
 }

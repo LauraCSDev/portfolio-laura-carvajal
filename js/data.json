@@ -114,8 +114,8 @@
       "en": "Technical Skills"
     },
     "subtitle": {
-      "es": "Tecnologías y herramientas que domino",
-      "en": "Technologies and tools I master"
+      "es": "Tecnologías y herramientas",
+      "en": "Technologies and tools"
     },
     "categories": [
       {
@@ -126,12 +126,14 @@
         },
         "icon": "fas fa-code",
         "skills": [
-          { "name": "React", "level": 80 },
-          { "name": "JavaScript", "level": 85 },
-          { "name": "HTML5", "level": 90 },
-          { "name": "CSS3", "level": 90 },
-          { "name": "Tailwind CSS", "level": 90 },
-          { "name": "TypeScript", "level": 85 }
+          { "name": "React", "logo": "react" },
+          { "name": "JavaScript", "logo": "javascript" },
+          { "name": "HTML5", "logo": "html5" },
+          { "name": "CSS3", "logo": "css3" },
+          { "name": "Tailwind CSS", "logo": "tailwindcss" },
+          { "name": "TypeScript", "logo": "typescript" },
+          { "name": { "es": "Accesibilidad web", "en": "Web accessibility" }, "symbol": "universal-access" },
+          { "name": { "es": "Diseño responsive", "en": "Responsive design" }, "symbol": "mobile-screen-button" }
         ]
       },
       {
@@ -142,12 +144,13 @@
         },
         "icon": "fas fa-server",
         "skills": [
-          { "name": "Flutter", "level": 85 },
-          { "name": "Dart", "level": 85 },
-          { "name": "Java", "level": 80 },
-          { "name": "Node.js", "level": 80 },
-          { "name": "Python", "level": 95 },
-          { "name": "Spring Boot", "level": 60 }
+          { "name": "Flutter", "logo": "flutter" },
+          { "name": "Dart", "logo": "dart" },
+          { "name": "Java", "logo": "java" },
+          { "name": "Node.js", "logo": "nodejs" },
+          { "name": "Python", "logo": "python" },
+          { "name": "Spring Boot", "logo": "spring" },
+          { "name": { "es": "API REST", "en": "REST API" }, "symbol": "network-wired" }
         ]
       },
       {
@@ -158,13 +161,13 @@
         },
         "icon": "fas fa-tools",
         "skills": [
-          { "name": "Git/GitHub", "level": 90 },
-          { "name": "AWS", "level": 60 },
-          { "name": "MySQL", "level": 60 },
-          { "name": "Firebase", "level": 85 },
-          { "name": "Copilot", "level": 100 },
-          { "name": "Docker", "level": 30 },
-          { "name": "UX/UI Design", "level": 85 }
+          { "name": "Git/GitHub", "logo": "git" },
+          { "name": "AWS", "logo": "amazonwebservices" },
+          { "name": "MySQL", "logo": "mysql" },
+          { "name": "Firebase", "logo": "firebase" },
+          { "name": "Copilot", "symbol": "robot" },
+          { "name": "Docker", "logo": "docker" },
+          { "name": "UX/UI Design", "symbol": "pen-ruler" }
         ]
       }
     ]
@@ -194,14 +197,6 @@
           "es": "Desarrollo y mantenimiento de aplicaciones móviles y web de alta calidad, aplicando técnicas de modelado, estándares, patrones y herramientas acordadas.\nLiderazgo de equipo técnico y mentor de desarrolladores en sistemas Atomic Design y accesibilidad.",
           "en": "Development and maintenance of high-quality mobile and web applications, applying modeling techniques, standards, agreed patterns and tools.\nTechnical team leadership and mentoring developers in Atomic Design and accessibility systems."
         },
-        "skills": [
-          "Flutter",
-          "Git",
-          "Dart",
-          "Accessibility",
-          "Atomic Design",
-          "Team Lead"
-        ],
         "type": "work"
       },
       {
@@ -219,15 +214,6 @@
           "es": "Desarrollo y mantenimiento de aplicaciones móviles y web de alta calidad, aplicando técnicas de modelado, estándares, patrones y herramientas acordadas. Liderazgo de equipo técnico y mentor de desarrolladores en sistemas Atomic Design.",
           "en": "Development and maintenance of high-quality mobile and web applications, applying modeling techniques, standards, agreed patterns and tools. Technical team leadership and mentoring developers in Atomic Design systems."
         },
-        "skills": [
-          "Java",
-          "Flutter",
-          "AWS",
-          "Git",
-          "Dart",
-          "Atomic Design",
-          "Team Lead"
-        ],
         "type": "work"
       },
       {
@@ -245,16 +231,6 @@
           "es": "Profesora universitaria en la Facultad de Ingeniería en Sistemas de Computación. Enseñanza de programación, desarrollo de software y tecnologías modernas a estudiantes de ingeniería.",
           "en": "University professor at the Faculty of Computer Systems Engineering. Teaching programming, software development and modern technologies to engineering students."
         },
-        "skills": [
-          "Java",
-          "Raptor",
-          "SCRUM",
-          "Spring Boot",
-          "MySQL",
-          "Git",
-          "Python",
-          "Enseñanza"
-        ],
         "type": "work"
       },
       {
@@ -272,14 +248,6 @@
           "es": "Desarrollo Frontend como Software Developer, realizando también tareas de cIQ, DevRel y diseño UX/UI. Creación de interfaces web modernas y experiencias de usuario optimizadas.",
           "en": "Frontend development as Software Developer, also performing cIQ, DevRel and UX/UI design tasks. Creation of modern web interfaces and optimized user experiences."
         },
-        "skills": [
-          "React",
-          "GraphQL",
-          "Tailwind",
-          "Node.js",
-          "TypeScript",
-          "UX/UI"
-        ],
         "type": "work"
       },
       {
@@ -297,7 +265,6 @@
           "es": "Desarrollo Frontend como Software Developer, especializada en crear interfaces de usuario modernas y responsivas utilizando las últimas tecnologías web.",
           "en": "Frontend development as Software Developer, specialized in creating modern and responsive user interfaces using the latest web technologies."
         },
-        "skills": ["React", "GraphQL", "Tailwind", "Node.js", "TypeScript"],
         "type": "work"
       },
       {
@@ -339,6 +306,24 @@
       "en": "Professional certifications and specialization courses"
     },
     "items": [
+      {
+        "id": "w3cx-accessibility",
+        "title": {
+          "es": "WAI0.1x · Introducción a la accesibilidad web",
+          "en": "WAI0.1x · Introduction to Web Accessibility"
+        },
+        "company": "W3Cx · edX",
+        "id_number": "fd857eab8a5a4f90ab5c21802c81d302",
+        "date": "2026-11-24",
+        "description": {
+          "es": "Certificado verificado emitido el 24 de noviembre de 2026.",
+          "en": "Verified certificate issued on November 24, 2026."
+        },
+        "technologies": [
+          "W3C WAI"
+        ],
+        "icon": "fas fa-universal-access"
+      },
       {
         "id": "flutter",
         "title": {

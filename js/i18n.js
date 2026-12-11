@@ -235,15 +235,11 @@ class SkillsComponent {
       const categoryDiv = this.createCategoryElement(category, currentLang);
       skillsGrid.appendChild(categoryDiv);
     });
-
-    this.animateSkillBars();
   }
 
   createCategoryElement(category, currentLang) {
     const categoryDiv = document.createElement("div");
     categoryDiv.className = "skill-category";
-
-    const skillCount = category.skills.length;
 
     categoryDiv.innerHTML = `
       <div class="glass-reflection-1"></div>
@@ -255,75 +251,25 @@ class SkillsComponent {
         </div>
         <div class="skill-category-title">
           <h3>${category.title[currentLang]}</h3>
-          <div class="skill-category-count">${skillCount} ${
-      currentLang === "es" ? "habilidades" : "skills"
-    }</div>
         </div>
       </div>
       
-      <div class="skill-list">
+      <ul class="skill-list">
         ${category.skills
-          .map((skill) => this.createSkillItemHTML(skill))
+          .map((skill) => this.createSkillItemHTML(skill, currentLang))
           .join("")}
-      </div>
+      </ul>
     `;
 
     return categoryDiv;
   }
 
-  createSkillItemHTML(skill) {
-    // Obtener nivel en texto con traducciones
-    const getLevelText = (level, lang) => {
-      if (level >= 90) {
-        return lang === "es" ? "Experto" : "Expert";
-      } else if (level >= 80) {
-        return lang === "es" ? "Avanzado" : "Advanced";
-      } else if (level >= 70) {
-        return lang === "es" ? "Competente" : "Proficient";
-      } else {
-        return lang === "es" ? "Intermedio" : "Intermediate";
-      }
-    };
-
-    const currentLang = this.languageManager.getCurrentLanguage();
-    const levelText = getLevelText(skill.level, currentLang);
-
-    return `
-      <div class="skill-item">
-        <div class="skill-name-row">
-          <span class="skill-name">${skill.name}</span>
-          <span class="skill-percentage">${skill.level}%</span>
-        </div>
-        <div class="skill-bar-container">
-          <div class="skill-bar">
-            <div class="skill-progress" data-level="${skill.level}" style="width: 0%;"></div>
-          </div>
-          <div class="skill-level-label">${levelText}</div>
-        </div>
-      </div>
-    `;
-  }
-
-  animateSkillBars() {
-    const skillBars = document.querySelectorAll(".skill-progress");
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const bar = entry.target;
-            const level = bar.getAttribute("data-level");
-            setTimeout(() => {
-              bar.style.width = `${level}%`;
-            }, 100);
-            observer.unobserve(bar);
-          }
-        });
-      },
-      { threshold: 0.2 }
-    );
-
-    skillBars.forEach((bar) => observer.observe(bar));
+  createSkillItemHTML(skill, currentLang) {
+    const name = typeof skill.name === "string" ? skill.name : skill.name[currentLang];
+    const icon = skill.logo
+      ? `<img src="img/skills/${skill.logo}.svg" width="22" height="22" alt="">`
+      : `<i class="fas fa-${skill.symbol}" aria-hidden="true"></i>`;
+    return `<li class="chip technology-chip">${icon}<span>${name}</span></li>`;
   }
 }
 
@@ -516,11 +462,11 @@ class PortfolioI18n {
           <h4>${job.company}</h4>
           <span class="timeline-date">${job.period[currentLang]}</span>
           <p>${job.description[currentLang]}</p>
-          <div class="timeline-skills">
+          ${job.skills?.length ? `<div class="timeline-skills">
             ${job.skills
               .map((skill) => `<span class="skill-tag">${skill}</span>`)
               .join("")}
-          </div>
+          </div>` : ""}
         </div>
       `;
 
