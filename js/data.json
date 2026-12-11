@@ -325,8 +325,8 @@
         "id_number": "fd857eab8a5a4f90ab5c21802c81d302",
         "date": "2026-11-24",
         "description": {
-          "es": "Certificado verificado emitido el 24 de noviembre de 2026.",
-          "en": "Verified certificate issued on November 24, 2026."
+          "es": "Fundamentos para eliminar barreras que encuentran las personas con discapacidad al usar la web, como imágenes sin texto alternativo o controles que requieren un ratón. Certificado verificado del curso de W3Cx, emitido por edX el 24 de noviembre de 2026.",
+          "en": "Foundations of removing barriers that people with disabilities encounter on the web, such as images without text alternatives or controls that require a mouse. Verified certificate for the W3Cx course, issued by edX on November 24, 2026."
         },
         "technologies": ["W3C WAI"],
         "icon": "fas fa-universal-access"
