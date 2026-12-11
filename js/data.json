@@ -9,11 +9,11 @@
       "en": "Laura Carvajal"
     },
     "title": {
-      "es": "Analista Programador II | Frontend Developer | UX/UI Designer",
-      "en": "Software Analyst II | Frontend Developer | UX/UI Designer"
+      "es": "Ingeniera de Software | Frontend Developer | UX/UI Designer",
+      "en": "Software Engineer | Frontend Developer | UX/UI Designer"
     },
-    "age": 27,
-    "yearsExperience": 6,
+    "age": 28,
+    "yearsExperience": 7,
     "location": {
       "es": "Cartago, Costa Rica",
       "en": "Cartago, Costa Rica"
@@ -77,8 +77,8 @@
       "en": "About Me"
     },
     "intro": {
-      "es": "Soy una profesional de 27 años con más de 6 años de experiencia en desarrollo de software.",
-      "en": "I am a 27-year-old professional with more than 6 years of experience in software development."
+      "es": "Soy una profesional de 28 años con más de 7 años de experiencia en desarrollo de software.",
+      "en": "I am a 28-year-old professional with more than 7 years of experience in software development."
     },
     "description": {
       "es": "Actualmente me desempeño como Analista Programador II en BAC Latam y como Profesora Universitaria en la Universidad Fidélitas, combinando la práctica profesional con la enseñanza. <br/> <br/> Mi experiencia abarca desarrollo Frontend con React, desarrollo mobile con Flutter, y liderazgo de equipos técnicos. Me especializo en crear aplicaciones web y móviles de alta calidad, aplicando técnicas de modelado, estándares y patrones acordados. También tengo experiencia en cIQ, DevRel y diseño UX/UI.",
@@ -86,7 +86,7 @@
     },
     "stats": [
       {
-        "value": "+6",
+        "value": "+7",
         "label": {
           "es": "Años de Experiencia",
           "en": "Years of Experience"
@@ -182,13 +182,38 @@
       {
         "id": "bac",
         "title": {
+          "es": "Ingeniera de Software I",
+          "en": "Software Engineer I"
+        },
+        "company": "BAC Latam",
+        "period": {
+          "es": "Agosto 2026 - Presente",
+          "en": "August 2026 - Present"
+        },
+        "description": {
+          "es": "Desarrollo y mantenimiento de aplicaciones móviles y web de alta calidad, aplicando técnicas de modelado, estándares, patrones y herramientas acordadas.\nLiderazgo de equipo técnico y mentor de desarrolladores en sistemas Atomic Design y accesibilidad.",
+          "en": "Development and maintenance of high-quality mobile and web applications, applying modeling techniques, standards, agreed patterns and tools.\nTechnical team leadership and mentoring developers in Atomic Design and accessibility systems."
+        },
+        "skills": [
+          "Flutter",
+          "Git",
+          "Dart",
+          "Accessibility",
+          "Atomic Design",
+          "Team Lead"
+        ],
+        "type": "work"
+      },
+      {
+        "id": "bac",
+        "title": {
           "es": "Analista Programador II",
           "en": "Software Analyst II"
         },
         "company": "BAC Latam",
         "period": {
-          "es": "Octubre 2023 - Presente",
-          "en": "October 2023 - Present"
+          "es": "Octubre 2023 - Agosto 2026",
+          "en": "October 2023 - August 2026"
         },
         "description": {
           "es": "Desarrollo y mantenimiento de aplicaciones móviles y web de alta calidad, aplicando técnicas de modelado, estándares, patrones y herramientas acordadas. Liderazgo de equipo técnico y mentor de desarrolladores en sistemas Atomic Design.",
@@ -413,6 +438,21 @@
       "en": "Some of my featured work"
     },
     "items": [
+      {
+        "id": "Plantopía",
+        "title": {
+          "es": "'PlantDex' para los amantes de las plantas",
+          "en": "'PlantDex' for plant lovers"
+        },
+        "description": {
+          "es": "Plantopía es una plataforma de colección y cuidado de plantas. El catálogo describe especies y el inventario distingue cada ejemplar físico. \nPlantDex es público y se puede consultar sin cuenta. Las acciones personales solo aparecen con sesión iniciada y sus operaciones requieren correo verificado.",
+          "en": "Plantopía is a platform for collecting and caring for plants. The catalog describes species and the inventory distinguishes each physical specimen. \nPlantDex is public and can be consulted without an account. Personal actions only appear with an active session and their operations require a verified email."
+        },
+        "technologies": ["react", "vite", "TypeScript", "Node", "Firebase"],
+        "image": "img/projects/landing.jpg",
+        "demo": "https://your-plantopia.web.app",
+        "code": "#"
+      },
       {
         "id": "FisioMov",
         "title": {
