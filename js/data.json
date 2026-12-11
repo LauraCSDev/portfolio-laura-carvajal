@@ -132,8 +132,14 @@
           { "name": "CSS3", "logo": "css3" },
           { "name": "Tailwind CSS", "logo": "tailwindcss" },
           { "name": "TypeScript", "logo": "typescript" },
-          { "name": { "es": "Accesibilidad web", "en": "Web accessibility" }, "symbol": "universal-access" },
-          { "name": { "es": "Diseño responsive", "en": "Responsive design" }, "symbol": "mobile-screen-button" }
+          {
+            "name": { "es": "Accesibilidad web", "en": "Web accessibility" },
+            "symbol": "universal-access"
+          },
+          {
+            "name": { "es": "Diseño responsive", "en": "Responsive design" },
+            "symbol": "mobile-screen-button"
+          }
         ]
       },
       {
@@ -150,7 +156,10 @@
           { "name": "Node.js", "logo": "nodejs" },
           { "name": "Python", "logo": "python" },
           { "name": "Spring Boot", "logo": "spring" },
-          { "name": { "es": "API REST", "en": "REST API" }, "symbol": "network-wired" }
+          {
+            "name": { "es": "API REST", "en": "REST API" },
+            "symbol": "network-wired"
+          }
         ]
       },
       {
@@ -319,9 +328,7 @@
           "es": "Certificado verificado emitido el 24 de noviembre de 2026.",
           "en": "Verified certificate issued on November 24, 2026."
         },
-        "technologies": [
-          "W3C WAI"
-        ],
+        "technologies": ["W3C WAI"],
         "icon": "fas fa-universal-access"
       },
       {
@@ -493,7 +500,7 @@
         },
         "technologies": [
           "React",
-          "Firebase",
+          "Javascript",
           "Tailwind CSS",
           "Diseño Responsivo"
         ],
